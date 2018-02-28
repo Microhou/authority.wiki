@@ -13,3 +13,10 @@ ArrayList<String> notes = new ArrayList<String>
 * 容器的类型
 * 元素的类型
 ArrayList 
+对象数组中的每个元素都是对象的管理者而非对象本身。
+for -each 循环对 对象数组 是不一样的，
+Set 集合当中是没有排序，Set 当中的值是没有重复的。
+Hash 表
+键是唯一的
+## 继承
+当子类和父类有相同的成员变量时，父类的会被隐藏
