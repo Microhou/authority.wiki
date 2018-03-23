@@ -153,5 +153,9 @@ void printStackTrace()
 * 当覆盖一个函数的时候，子类不能声明抛出比父类的版本更多的异常
 * 在子类的构造函数中，必须声明父类可能抛出的全部异常。
 
-###流
+# 流
+流的基础类
+InputStream 
+OutputStream 
+
 
