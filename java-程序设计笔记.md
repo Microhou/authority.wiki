@@ -155,7 +155,21 @@ void printStackTrace()
 
 # 流
 流的基础类
-InputStream 
-OutputStream 
+InputStream 只能处理字节流 
+OutputStream 只能处理字节流
 
+文件流
+FileInputStream 
+FileOutputStream 
+对文件读写操作 
+更常用是以在内存数据或通信数据上建立的流，如数据库的二进制数据读写或网络端口通信。
+具体的文件读写往往有更专业的类。比如配置文件和日志文件。
+DataInputStream 
+DataOutputStream 
+用以读写二进制方式表达的基本数据类型的数据
 
+文本数据
+Reader/Writer
+
+常用 bufferedReader 
+readLine()
