@@ -34,3 +34,17 @@
 *   500, Internal Server Error，服务器发生错误
 ### 2.8 statusText
    statusText属性为只读属性，返回一个字符串，表示服务器发送的状态提示。不同于status属性，该属性包含整个状态信息，比如”200 OK“。
+
+# 3 XMLHttpRequest实例的方法
+ 3.1 abort()
+ abort方法用来终止已经发出的HTTP请求。
+3.2
+ open() XMLHttpRequest对象的open方法用于指定发送HTTP请求的参数，它的使用格式如下，一共可以接受五个参数。
+
+# Cookie
+ Cookie 是服务器保存在浏览器的一小段文本信息，每个 Cookie 的大小一般不能超过4KB。浏览器每次向服务器发出请求，就会自动附上这段信息。
+ window.navigator.cookieEnabled属性返回一个布尔值，表示浏览器是否打开 Cookie 功能。
+ document.cookie属性返回当前网页的 Cookie。
+### 2. Cookie 与 HTTP 协议
+  Cookie 由 HTTP 协议生成，也主要是供 HTTP 协议使用。
+  
