@@ -49,7 +49,7 @@
   Cookie 由 HTTP 协议生成，也主要是供 HTTP 协议使用。
 
 
-###Promise and deferred 
-deferred 对象是用来处理异步请求的回调函数，它是jQuery对Promises接口的实现。Promises主要目的就是取代回调函数，成为非同步操作的解决方案。它的核心思想就是让非同步操作返回一个对象，其他操作都针对这个对象来完成。比如，假定ajax操作返回一个Promise对象。Promises是异步操作的通用接口。
+# Promise and deferred 
+  deferred 对象是用来处理异步请求的回调函数，它是jQuery对Promises接口的实现。Promises主要目的就是取代回调函数，成为非同步操作的解决方案。它的核心思想就是让非同步操作返回一个对象，其他操作都针对这个对象来完成。比如，假定ajax操作返回一个Promise对象。Promises是异步操作的通用接口。
 
 简单说，promise对象就是不能改变状态的deferred对象，也就是deferred的只读版。或者更通俗地理解成，promise是一个对将要完成的任务的承诺，排除了其他人破坏这个承诺的可能性，只能等待承诺方给出结果。
